@@ -86,6 +86,7 @@ Linux-Server-Administration-Lab/
 ├── screenshots/
 ├── backup-samples/
 └── README.md
+└── .gitignore
 ```
 
 ## Lab Environment
