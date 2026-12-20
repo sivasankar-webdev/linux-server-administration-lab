@@ -1,0 +1,27 @@
+# Linux backup archives
+*.tar
+*.tar.gz
+*.tgz
+
+# Log files
+*.log
+
+# Private SSH keys
+id_rsa
+id_ed25519
+*.pem
+*.key
+
+# Environment and credential files
+.env
+.env.*
+!.env.example
+
+# Temporary files
+*.tmp
+*.bak
+*~
+
+# Operating system files
+Thumbs.db
+.DS_Store
